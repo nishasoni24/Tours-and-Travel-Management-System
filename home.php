@@ -84,7 +84,7 @@
  <section class="hero">
  <h2>Your Next Adventure Starts Here</h2>
  <p>Plan Your dream vacation with us!</p2>
-<a href="destination.php" class="btn">Get Started</a>
+<a href="packages.php" class="btn">Get Started</a>
 <section>
 <section class="features">
  <div class="feature">
